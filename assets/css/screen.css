@@ -10,6 +10,7 @@
 @import "prefs.css";
 @import "carousel.css";
 @import "embed.css";
+@import "naselja.css";
 
 :root {
     --head-nav-gap: 32px;
