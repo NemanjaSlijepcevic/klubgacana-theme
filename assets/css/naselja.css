@@ -1,0 +1,55 @@
+/* --- village monographs (tag "naselja") ---------------------------------
+ * One face and one size for all copy; only headings and the sources differ. */
+
+.gh-article.tag-naselja {
+    --copy-size: 1.8rem;
+}
+
+.gh-article.tag-naselja,
+.gh-article.tag-naselja h1,
+.gh-article.tag-naselja h2,
+.gh-article.tag-naselja .gh-article-tag,
+.gh-article.tag-naselja .gh-article-meta,
+.gh-article.tag-naselja .gh-content,
+.gh-article.tag-naselja .gh-content table,
+.gh-article.tag-naselja figcaption {
+    font-family: var(--font-serif);
+}
+
+.gh-article.tag-naselja .gh-article-excerpt,
+.gh-article.tag-naselja .gh-content,
+.gh-article.tag-naselja .gh-content table,
+.gh-article.tag-naselja figcaption {
+    font-size: var(--copy-size);
+}
+
+.gh-article.tag-naselja .gh-content table {
+    width: 100%;
+    line-height: 1.5;
+    border-collapse: collapse;
+}
+
+.gh-article.tag-naselja .gh-content th,
+.gh-article.tag-naselja .gh-content td {
+    padding: 0.5em 0.75em 0.5em 0;
+    text-align: left;
+    vertical-align: top;
+    overflow-wrap: break-word;
+    border-bottom: 1px solid var(--rule-strong);
+}
+
+/* Everything after the "Извори" heading; Ghost percent-encodes its id. */
+.gh-article.tag-naselja .gh-content h2[id="%D0%B8%D0%B7%D0%B2%D0%BE%D1%80%D0%B8"] ~ * {
+    font-size: 1.5rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 767px) {
+    .gh-article.tag-naselja {
+        --copy-size: 1.7rem;
+    }
+
+    .gh-article.tag-naselja .gh-content h2[id="%D0%B8%D0%B7%D0%B2%D0%BE%D1%80%D0%B8"] ~ * {
+        font-size: 1.4rem;
+    }
+}

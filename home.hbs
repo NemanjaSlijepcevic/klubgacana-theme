@@ -28,6 +28,13 @@
             {{#get "tags" filter="slug:[{{@custom.enter_tag_slugs_for_primary_sections}}]"}}
                 {{#foreach tags}}
                     {{> "topic-grid"}}
+                    {{#match slug "dogadjaji"}}
+                        {{#get "tags" filter="slug:naselja" limit="1" as |villages|}}
+                            {{#foreach villages}}
+                                {{> "topic-grid"}}
+                            {{/foreach}}
+                        {{/get}}
+                    {{/match}}
                 {{/foreach}}
             {{/get}}
         {{else}}
